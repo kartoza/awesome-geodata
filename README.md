@@ -69,6 +69,7 @@ The following outline lists of spatial datasources similar to this list:
 
 - A List of related but dissimilar community lists is available in the "Prior Art" section of the [About Page](about.md#prior-art)
 - https://en.wikipedia.org/wiki/List_of_GIS_data_sources - Wikipedia equivalent of awesome-geodata
+- https://georutter.org/ - Guides to geospatial data sources by country and topic (energy, grid, infrastructure, land), with tested access methods, coverage notes and a JSON API.
 
 ## Catalogues
 
