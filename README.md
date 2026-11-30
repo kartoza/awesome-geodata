@@ -211,6 +211,7 @@ The United States of America
 - 2026 :recycle: https://flocklocations.com/data - US ALPR (license plate reader) camera locations, downloadable as CSV and GeoJSON under CC BY 4.0, with a public export endpoint that needs no key. Each record is labeled Community Confirmed or 3rd Party / Unconfirmed.
 - 2026 :recycle: https://hotspringswest.com/data/ - Hot Springs West: 307 hot springs in 12 western US states (location, water temperature, access, fee) with a daily closure, wildfire and weather warning status from USFS, NIFC, NWS and NPS feeds. CSV, JSON and GeoJSON, rebuilt daily, CC BY 4.0
 - 2026 :recycle: https://groundworkmap.com/data/florida-land-prices - Groundwork: Florida vacant-land price medians from recorded deed sales (USD per acre for sales of 1 acre or more, and per lot under 1 acre) for 67 counties and 367 cities, with each row's sale count and months covered; no median under 5 sales. CSV and JSON with Croissant metadata and a DCAT-US catalog at /data.json, CC BY 4.0
+- 2026 :recycle: https://github.com/privatewell/us-private-wells-by-county - US Private Wells by County: county statistics from 6,820,947 household (domestic) well records in official state databases for 39 US states, covering well depth percentiles, static water level, yield, median depth before 1990 and since 2010, and a second table of measured groundwater quality from the Water Quality Portal. Tables keyed by county FIPS code (no boundary geometry), CSV, CC BY 4.0, archived on [Zenodo](https://zenodo.org/records/24379214) (DOI 10.5281/zenodo.24377826).
 
 ##### Oklahoma
 
