@@ -158,6 +158,7 @@ Canada
 
 - https://open.canada.ca/en/open-maps - Government of Canada’s geospatial information portal
 - http://cgrsc.ca/resources/geodetic-control-networks/provincial-networks/ - Control Networks Canadian Geodetic Reference System Committee
+- 2026 :recycle: https://huggingface.co/datasets/gridpin/ca-charities-geocoded - Canadian registered charities from the CRA List of Charities (2024 file): 65,923 rows with a point for each street address, geocoded offline, and the precision of each point. Parquet
 
 ##### Provincial Portals
 
@@ -193,6 +194,7 @@ New Zealand
 - https://data-aucklandcouncil.opendata.arcgis.com/ - Auckland Council open data portal; the underlying [GeoMaps ArcGIS REST services](https://devstack.co.nz/development-tools/auckland-council-geomaps-api) return zone and parcel geometry as JSON with no API key, CC-BY 4.0
 - https://data-atgis.opendata.arcgis.com/ - [Auckland Transport Open GIS Data](https://devstack.co.nz/development-tools/auckland-transport-gis-api) - parking, cycle network, road and bus layers as queryable ArcGIS REST, no key required, weekly refresh
 - https://unitaryplan.aucklandcouncil.govt.nz/ - Auckland Unitary Plan; zone polygons are [queryable programmatically](https://devstack.co.nz/development-tools/auckland-unitary-plan-api) though the rule text is not
+- 2026 :recycle: https://huggingface.co/datasets/gridpin/nz-charities-geocoded - New Zealand registered charities from the Charities Register (2026-11-28): 28,170 rows with a point for each street address, geocoded offline, and the precision of each point. Parquet
 
 #### TR
 
@@ -211,6 +213,7 @@ The United States of America
 - 2026 :recycle: https://flocklocations.com/data - US ALPR (license plate reader) camera locations, downloadable as CSV and GeoJSON under CC BY 4.0, with a public export endpoint that needs no key. Each record is labeled Community Confirmed or 3rd Party / Unconfirmed.
 - 2026 :recycle: https://hotspringswest.com/data/ - Hot Springs West: 307 hot springs in 12 western US states (location, water temperature, access, fee) with a daily closure, wildfire and weather warning status from USFS, NIFC, NWS and NPS feeds. CSV, JSON and GeoJSON, rebuilt daily, CC BY 4.0
 - 2026 :recycle: https://groundworkmap.com/data/florida-land-prices - Groundwork: Florida vacant-land price medians from recorded deed sales (USD per acre for sales of 1 acre or more, and per lot under 1 acre) for 67 counties and 367 cities, with each row's sale count and months covered; no median under 5 sales. CSV and JSON with Croissant metadata and a DCAT-US catalog at /data.json, CC BY 4.0
+- 2026 :recycle: https://huggingface.co/datasets/gridpin/us-nonprofits-geocoded - US tax-exempt organizations from the IRS Exempt Organizations Business Master File (2026-11-10 extract): 1.6 million rows with a point for each street address, geocoded offline, and the precision of each point. Parquet
 
 ##### Oklahoma
 
