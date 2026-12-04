@@ -103,6 +103,7 @@ High level data services and sources that provide information at the global leve
 - :muscle: https://www.usgs.gov/products/data-and-tools/overview - usgs has many resources
 - :muscle: https://www.fao.org/geospatial/resources/data-portals/ - Spatial data portals from the Food and Agriculture Organization of the United Nations
 - :gem: https://stacindex.org/ - An index site for known [STAC](https://stacspec.org/) catalogues
+- :gem: https://github.com/audiala/open-data - Audiala Places: 33,289 Wikidata-linked cultural landmarks and travel POIs across 93 countries and 11 languages in CC BY 4.0 GeoJSON and CSV ([Zenodo DOI](https://doi.org/10.5281/zenodo.24847659), published by https://audiala.com)
 
 #### OpenStreetMap (OSM)
 
