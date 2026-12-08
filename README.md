@@ -88,6 +88,7 @@ High level data services and sources that provide information at the global leve
 
 - :muscle: :gem: https://data.worldbank.org/ - Worldbank Data Catalogue
 - :gem: https://www.naturalearthdata.com/ - High level world data useful for cartography
+- :gem: :zero: https://github.com/world-geography/open-blank-world-maps - 18 CC BY 4.0 watermark-free blank political maps & zero-overlap numbered answer keys (144 editable SVGs, 300 DPI US Letter/A4 vector PDFs, PNG previews & CSV catalog covering 195 countries + 12 national Admin-1 divisions, derived from Natural Earth)
 - :gem: https://www.geoboundaries.org/index.html#getdata - Global Database of Political Administrative Boundaries with custom attribution license
 - :moneybag: https://gadm.org/ - Initiative to maintain high resolution administrative area boundaries for all countries globally. Free for academic and non-commercial use, however commercial use or redistribution requires special permission.
 - :muscle: https://www.copernicus.eu/en/access-data - European Space Agency Copernicus programme data
