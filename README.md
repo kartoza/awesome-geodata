@@ -152,6 +152,12 @@ Portals, data hubs, and catalogues curated by civic technology agencies and comm
 
 Data sources managed at the national level.
 
+#### AE
+
+United Arab Emirates
+
+- 2026 :recycle: https://github.com/taza-ae/dubai-coastline - Dubai shoreline for each year 1984–2026 (no clear scene for 1985) as GeoJSON, traced from Landsat and Sentinel-2, with the land area each island, port and canal added (CSV). CC BY 4.0
+
 #### CA
 
 Canada
