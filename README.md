@@ -171,6 +171,12 @@ France
 
 - https://cadastre.data.gouv.fr/ - French cadastral portal, including [data downloads](https://cadastre.data.gouv.fr/data/etalab-cadastre/) from the open [etalab cadstre project](https://github.com/etalab/cadastre)
 
+#### JP
+
+Japan
+
+- 2026 ♻️ https://tokyo-condo-explorer.japandigitalworks.workers.dev/ - Tokyo Condo Explorer: free browser demo exploring 1,000 selected 2025 Tokyo condominium historical transaction records sourced from Japan's MLIT Real Estate Information Library; free sample repository: https://github.com/japandigitalworks/tokyo-condo-explorer
+
 #### KE
 
 Kenya
