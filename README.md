@@ -171,6 +171,12 @@ France
 
 - https://cadastre.data.gouv.fr/ - French cadastral portal, including [data downloads](https://cadastre.data.gouv.fr/data/etalab-cadastre/) from the open [etalab cadstre project](https://github.com/etalab/cadastre)
 
+#### JP
+
+Japan
+
+- 2026 :recycle: https://github.com/carrabre/japan-tea-regions-geo-data - Verified RFC 7946 GeoJSON (WGS 84), CSV, JSON, and 14-row seasonal harvest calendar covering Japan's 19 tea-growing prefectures compiled from MAFF Crop Statistics (Japan PDL 1.0) and prefectural surveys, released under CC BY 4.0 with printable PNG/PDF atlas.
+
 #### KE
 
 Kenya
