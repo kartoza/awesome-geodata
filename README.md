@@ -171,6 +171,12 @@ France
 
 - https://cadastre.data.gouv.fr/ - French cadastral portal, including [data downloads](https://cadastre.data.gouv.fr/data/etalab-cadastre/) from the open [etalab cadstre project](https://github.com/etalab/cadastre)
 
+#### IT
+
+Italy
+
+- https://zornade.com/ - Italian cadastral and territorial data: 88 million parcels, geocoding, OMI valuations, risk layers and buildings via REST API and MCP; free tier with attribution, commercial licence for white-label use.
+
 #### KE
 
 Kenya
