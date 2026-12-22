@@ -275,6 +275,7 @@ These are typically expected to be at global or continental scale at least. Loca
 ### Aviation
 
 - 2026 :recycle: :unlock: https://adsbiq.com/api/other/parquet - Worldwide community-sourced ADS-B aircraft positions and state changes, published daily as ODbL-1.0 compressed Parquet with checksums, schema documentation, a sample, and Data Package metadata.
+- 2026 :recycle: :unlock: https://www.opdi.aero/ - Open Performance Data Initiative (OPDI): daily worldwide flight lists and every flight's events with positions, from off-block to in-block (taxiing, runway use, take-off, climb and descent, level-offs, flight level and FIR crossings, holdings, point merge, go-arounds, landing), derived from OpenSky Network ADS-B data, as Parquet. Free for non-profit research and education.
 ### Biodiversity Information
 
 - https://www.gbif.org/ - Global Biodiversity Information Facility provides free and open access to biodiversity data and species observations
