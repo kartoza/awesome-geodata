@@ -103,6 +103,7 @@ High level data services and sources that provide information at the global leve
 - :muscle: https://www.usgs.gov/products/data-and-tools/overview - usgs has many resources
 - :muscle: https://www.fao.org/geospatial/resources/data-portals/ - Spatial data portals from the Food and Agriculture Organization of the United Nations
 - :gem: https://stacindex.org/ - An index site for known [STAC](https://stacspec.org/) catalogues
+- 2026 :recycle: https://openplacerules.org - OpenPlaceRules: published rules for cameras, camera glasses, recording, drones and robots at 906 venues and public spaces in 49 jurisdictions, each with coordinates and a link to its official source. JSON and CSV downloads, static JSON API, ODbL-1.0.
 
 #### OpenStreetMap (OSM)
 
