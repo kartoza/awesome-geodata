@@ -165,6 +165,12 @@ Canada
 - https://geodiscover.alberta.ca - Enhanced details on Alberta's geospatial data
 - https://open.alberta.ca/opendata - Alberta Open Data Portal (includes spatial data)
 
+#### EE
+
+Estonia
+
+- https://haljas.avaandmed.ee/ - Green Earth Estonia: flood, noise, climate, protected nature, monument and register context for every Estonian address, building and parcel, compiled from the national open registers. Web pages, a JSON-LD HTTP API (OpenAPI) and a remote MCP server; free sign-in through id.gw.ee for the API.
+
 #### FR
 
 France
