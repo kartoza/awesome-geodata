@@ -194,6 +194,12 @@ New Zealand
 - https://data-atgis.opendata.arcgis.com/ - [Auckland Transport Open GIS Data](https://devstack.co.nz/development-tools/auckland-transport-gis-api) - parking, cycle network, road and bus layers as queryable ArcGIS REST, no key required, weekly refresh
 - https://unitaryplan.aucklandcouncil.govt.nz/ - Auckland Unitary Plan; zone polygons are [queryable programmatically](https://devstack.co.nz/development-tools/auckland-unitary-plan-api) though the rule text is not
 
+#### PH
+
+Philippines
+
+- 2026 :recycle: https://leaves.ph/data/per_lgu_canopy.geojson - Leaves.PH estimates annual tree canopy area and share by local government area for all 17 areas in Metro Manila. Sentinel-2-based, 2019–2026, CC BY 4.0.
+
 #### TR
 
 Türkiye
