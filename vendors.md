@@ -13,3 +13,4 @@ We try to keep things unbiased wherever possible, but appearances within this li
 - https://www.mapx.org/
 - https://arlula.com/
 - https://dchub.cloud/
+- https://nimbo.earth/products/earth-basemaps/super-resolution/
